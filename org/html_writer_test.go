@@ -61,32 +61,32 @@ var topLevelHLevelTests = map[struct {
 	TopLevelHLevel int
 	input          string
 }]string{
-	{1, "* Top-level headline"}:        "<h1 id=\"headline-1\">\nTop-level headline\n</h1>",
-	{1, "** Second-level headline"}:    "<h2 id=\"headline-1\">\nSecond-level headline\n</h2>",
-	{1, "*** Third-level headline"}:    "<h3 id=\"headline-1\">\nThird-level headline\n</h3>",
-	{1, "**** Fourth-level headline"}:  "<h4 id=\"headline-1\">\nFourth-level headline\n</h4>",
-	{1, "***** Fifth-level headline"}:  "<h5 id=\"headline-1\">\nFifth-level headline\n</h5>",
-	{1, "****** Sixth-level headline"}: "<h6 id=\"headline-1\">\nSixth-level headline\n</h6>",
+	{1, "* Top-level headline"}:        "<h1 id=\"top-level-headline\">\nTop-level headline\n</h1>",
+	{1, "** Second-level headline"}:    "<h2 id=\"second-level-headline\">\nSecond-level headline\n</h2>",
+	{1, "*** Third-level headline"}:    "<h3 id=\"third-level-headline\">\nThird-level headline\n</h3>",
+	{1, "**** Fourth-level headline"}:  "<h4 id=\"fourth-level-headline\">\nFourth-level headline\n</h4>",
+	{1, "***** Fifth-level headline"}:  "<h5 id=\"fifth-level-headline\">\nFifth-level headline\n</h5>",
+	{1, "****** Sixth-level headline"}: "<h6 id=\"sixth-level-headline\">\nSixth-level headline\n</h6>",
 
-	{2, "* Top-level headline"}:       "<h2 id=\"headline-1\">\nTop-level headline\n</h2>",
-	{2, "** Second-level headline"}:   "<h3 id=\"headline-1\">\nSecond-level headline\n</h3>",
-	{2, "*** Third-level headline"}:   "<h4 id=\"headline-1\">\nThird-level headline\n</h4>",
-	{2, "**** Fourth-level headline"}: "<h5 id=\"headline-1\">\nFourth-level headline\n</h5>",
-	{2, "***** Fifth-level headline"}: "<h6 id=\"headline-1\">\nFifth-level headline\n</h6>",
+	{2, "* Top-level headline"}:       "<h2 id=\"top-level-headline\">\nTop-level headline\n</h2>",
+	{2, "** Second-level headline"}:   "<h3 id=\"second-level-headline\">\nSecond-level headline\n</h3>",
+	{2, "*** Third-level headline"}:   "<h4 id=\"third-level-headline\">\nThird-level headline\n</h4>",
+	{2, "**** Fourth-level headline"}: "<h5 id=\"fourth-level-headline\">\nFourth-level headline\n</h5>",
+	{2, "***** Fifth-level headline"}: "<h6 id=\"fifth-level-headline\">\nFifth-level headline\n</h6>",
 
-	{3, "* Top-level headline"}:       "<h3 id=\"headline-1\">\nTop-level headline\n</h3>",
-	{3, "** Second-level headline"}:   "<h4 id=\"headline-1\">\nSecond-level headline\n</h4>",
-	{3, "*** Third-level headline"}:   "<h5 id=\"headline-1\">\nThird-level headline\n</h5>",
-	{3, "**** Fourth-level headline"}: "<h6 id=\"headline-1\">\nFourth-level headline\n</h6>",
+	{3, "* Top-level headline"}:       "<h3 id=\"top-level-headline\">\nTop-level headline\n</h3>",
+	{3, "** Second-level headline"}:   "<h4 id=\"second-level-headline\">\nSecond-level headline\n</h4>",
+	{3, "*** Third-level headline"}:   "<h5 id=\"third-level-headline\">\nThird-level headline\n</h5>",
+	{3, "**** Fourth-level headline"}: "<h6 id=\"fourth-level-headline\">\nFourth-level headline\n</h6>",
 
-	{4, "* Top-level headline"}:     "<h4 id=\"headline-1\">\nTop-level headline\n</h4>",
-	{4, "** Second-level headline"}: "<h5 id=\"headline-1\">\nSecond-level headline\n</h5>",
-	{4, "*** Third-level headline"}: "<h6 id=\"headline-1\">\nThird-level headline\n</h6>",
+	{4, "* Top-level headline"}:     "<h4 id=\"top-level-headline\">\nTop-level headline\n</h4>",
+	{4, "** Second-level headline"}: "<h5 id=\"second-level-headline\">\nSecond-level headline\n</h5>",
+	{4, "*** Third-level headline"}: "<h6 id=\"third-level-headline\">\nThird-level headline\n</h6>",
 
-	{5, "* Top-level headline"}:     "<h5 id=\"headline-1\">\nTop-level headline\n</h5>",
-	{5, "** Second-level headline"}: "<h6 id=\"headline-1\">\nSecond-level headline\n</h6>",
+	{5, "* Top-level headline"}:     "<h5 id=\"top-level-headline\">\nTop-level headline\n</h5>",
+	{5, "** Second-level headline"}: "<h6 id=\"second-level-headline\">\nSecond-level headline\n</h6>",
 
-	{6, "* Top-level headline"}: "<h6 id=\"headline-1\">\nTop-level headline\n</h6>",
+	{6, "* Top-level headline"}: "<h6 id=\"top-level-headline\">\nTop-level headline\n</h6>",
 }
 
 func TestTopLevelHLevel(t *testing.T) {
