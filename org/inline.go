@@ -390,7 +390,7 @@ func nextRune(input string, i int) rune {
 }
 
 func isValidPreChar(r rune) bool {
-	return r == utf8.RuneError || unicode.IsSpace(r) || strings.ContainsRune(`-({'"`, r)
+	return r == utf8.RuneError || unicode.IsSpace(r) || strings.ContainsRune(`-({'"¿¡`, r)
 }
 
 func isValidPostChar(r rune) bool {
